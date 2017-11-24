@@ -1,9 +1,14 @@
 # 레퍼런스 작성 해 주세요.
 
-# 소스 트리
+# 패키지 트리
 * BaseLibrary
-** DataFromNet
-*
+    * DataFromNet
+        * DictionaryData
+            * WordData
+            * WordBundle
+            * WordDictionary
+* Activities
+    * MainActivity
 
 # 기능에 따른 분류
 ## 서비스
