@@ -5,7 +5,7 @@
 * https://gist.github.com/ihoneymon/652be052a0727ad59601 (한국어)
 
 # 패키지 트리
-* [footer](https://github.com/queragion2726/LangStudyKbrd/wiki/_footer)
+* [footer에서 수정](https://github.com/queragion2726/LangStudyKbrd/wiki/_Footer)
 
 # 기능에 따른 분류
 ## 서비스
