@@ -5,14 +5,7 @@
 * https://gist.github.com/ihoneymon/652be052a0727ad59601 (한국어)
 
 # 패키지 트리
-* BaseLibrary
-  * DataFromNet
-    * [DictionaryData](https://github.com/queragion2726/LangStudyKbrd/wiki/DictonaryData)
-      * [WordData](https://github.com/queragion2726/LangStudyKbrd/wiki/WordData)
-      * [WordBundle](https://github.com/queragion2726/LangStudyKbrd/wiki/WordBundle)
-      * [WordDictionary](https://github.com/queragion2726/LangStudyKbrd/wiki/WordDictionary)
-* Activities (패키지로 따로 묶여있지 않음)
-  * MainActivity
+* [footer](https://github.com/queragion2726/LangStudyKbrd/wiki/_footer)
 
 # 기능에 따른 분류
 ## 서비스
