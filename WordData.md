@@ -11,5 +11,7 @@ private String[] meanings // 단어 뜻 들
 ```java
 public final static int NOUN = 1;
 public final static int VERB = 2;
-public final static int ADVJ = 3;
+public final static int A = 3;
+public final static int ADV = 4;
+public final static int CONJ = 5;
 ```
