@@ -3,7 +3,7 @@
 # 패키지 트리
 * BaseLibrary
     * DataFromNet
-        * DictionaryData
+        * [DictionaryData](https://github.com/queragion2726/LangStudyKbrd/wiki/DictonaryData)
             * [WordData](https://github.com/queragion2726/LangStudyKbrd/wiki/WordData)
             * [WordBundle](https://github.com/queragion2726/LangStudyKbrd/wiki/WordBundle)
             * [WordDictionary](https://github.com/queragion2726/LangStudyKbrd/wiki/WordDictionary)
