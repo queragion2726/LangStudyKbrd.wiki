@@ -7,7 +7,7 @@
             * WordData
             * WordBundle
             * WordDictionary
-* Activities
+* Activities (패키지로 따로 묶여있지 않음)
     * MainActivity
 
 # 기능에 따른 분류
