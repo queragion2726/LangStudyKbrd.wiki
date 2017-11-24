@@ -23,7 +23,7 @@
 
 # 코드 블럭 넣는법
 
-<pre><code> ```java
+<pre><code>```java
 public int data;
 public String strData;
 ```
@@ -35,4 +35,5 @@ public int data;
 public String strData;
 ```
 
-주의 : <pre><code>`는 '이 아니다 ~ 키보드 키 잘 보면 ` 있다 '`달라!</code></pre>
+주의 : 
+<pre><code>`는 '이 아니다 ~ 키보드 키 잘 보면 ` 있다 '`달라!</code></pre>
