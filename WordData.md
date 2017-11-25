@@ -17,13 +17,7 @@ public final static int CONJ = 5;
 ```
 
 ## 함수 목록
-
-### Getter
-```java
-public String getWordsString()
-public String[] getMeanings()
-public int getPartOfSpeech()
-```
+Getter만 존재
 
 ## 생성자
 ```java
