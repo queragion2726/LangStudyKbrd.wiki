@@ -15,3 +15,17 @@ public final static int A = 3;
 public final static int ADV = 4;
 public final static int CONJ = 5;
 ```
+
+## 함수 목록
+
+### Getter
+```java
+public String getWordsString()
+public String[] getMeanings()
+public int getPartOfSpeech()
+```
+
+## 생성자
+```java
+public WordData(String wordString, int partOfSpeech, String... meanings)
+```
