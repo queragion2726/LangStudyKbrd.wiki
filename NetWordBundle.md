@@ -3,7 +3,7 @@
 
 ## 필드 목록
 ```java
-private Dictionary<Integer, WordData> wordDataDictionary;
+private Map<Integer, NetWordData> NetDataMap;
 // Integer(품사)를 key값으로 가지는, 단어 데이터들의 사전
 private String wordString;
 // 해당 번들이 가지고 있는 단어 스트링
@@ -17,13 +17,13 @@ private String wordString;
 만약 해당하는 품사가 존재하지 않으면 null을 반환합니다.
 
 ```java
-2. public Enumeration<WordData> getWordDatas()
+2. public Collection<WordData> getWordDatas()
 ```
-순차 접근 가능한 WordData들을 Enumeration 형식으로 반환합니다.
+순차 접근 가능한 WordData들을 Collection 형식으로 반환합니다.
 다음과 같은 방법으로 사용할 수 있습니다.
 ```java
-Enumeration<WordData> e;
-while(e.hasMoreElements()){
+Collection<WordData> e;
+for(WordData d : e) {
   System.out.println("단어 : " + e.nextElement());
 }
 ```
