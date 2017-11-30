@@ -2,8 +2,8 @@
 * BaseLibrary
   * DataFromNet
     * [DictionaryData](https://github.com/queragion2726/LangStudyKbrd/wiki/DictonaryData)
-      * [WordData](https://github.com/queragion2726/LangStudyKbrd/wiki/WordData)
-      * [WordBundle](https://github.com/queragion2726/LangStudyKbrd/wiki/WordBundle)
-      * [WordDictionary](https://github.com/queragion2726/LangStudyKbrd/wiki/WordDictionary)
+      * [NetWordData](https://github.com/queragion2726/LangStudyKbrd/wiki/NetWordData)
+      * [NetWordBundle](https://github.com/queragion2726/LangStudyKbrd/wiki/NetWordBundle)
+      * [NetWordDictionary](https://github.com/queragion2726/LangStudyKbrd/wiki/NetWordDictionary)
 * Activities (패키지로 따로 묶여있지 않음)
   * MainActivity
